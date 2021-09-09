@@ -17,6 +17,11 @@ Took init React Native code & begun re-implemented old project. I began added th
 
 commits: none
 
+09/08/21
+
+After HOURS of fighting with GoogleSignIn's DEVELOPER_ERROR authentication error, I have correctly authenticated with GoogleAuth. This method of authentication with React Native was much different than the standard Android implementation. It required a specific and unique SHA-1 key that resided inside of the project files whereas every command I was previously using was utilizing an machine-specific key that wasn't recognized by firestore. The thread that solved my issue: https://stackoverflow.com/a/67968820/15716586
+
+commits: 
 
 
 
