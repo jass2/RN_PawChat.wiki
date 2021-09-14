@@ -27,7 +27,9 @@ commits: https://github.com/jass2/RN_PawChat/commit/1cd7d5c7a05a1f8a5da355d8f78a
 
 With the authentication completed, I began work on a fluid login/logout sequence with formatting login page, authenticated landing page, and logout button that returns to the login page. Current documentation in React Native for GoogleSignIn around this lifecycle sequence is split in syntax between pre-React 16.8 and post-React 16.8. The big push by React is to leave the realm of Class-based components and enter functional-based declarations of components as of mid-2019. However, this change has taken a lot of time for libraries to update their documentation & implementations for React Native. 
 
-In the case of GoogleSignIn, the official React Native docs for GoogleFirestore, and the docs for GoogleSignIn, use two different declarations of react components, increasing the learning curve. My project will use the latest functional-based component system, but the headaches are present when sifting through react code pre-16.8. 
+In the case of GoogleSignIn, the official React Native docs for GoogleFirestore, and the docs for GoogleSignIn, use two different declarations of react components, increasing the learning curve. My project will use the latest functional-based component system, but the headaches are present when sifting through react code pre-16.8.
+
+commit: https://github.com/jass2/RN_PawChat/commit/d1844e6c91f19cf27aada430276c7772d1c01d40 
 
 
 
