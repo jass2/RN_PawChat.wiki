@@ -32,4 +32,10 @@ In the case of GoogleSignIn, the official React Native docs for GoogleFirestore,
 commit: https://github.com/jass2/RN_PawChat/commit/d1844e6c91f19cf27aada430276c7772d1c01d40 
 
 
+09/24/21
+
+The last week I've been driving myself up a wall using around this [firebase/unavailable] error found here: https://github.com/invertase/react-native-firebase/issues/1441 . This error is incredibly broad and is a general catch-all from anything to billing, firebase misconfiguration, SHA key mismatches, incorrect token management, and incompatible android SDK versions with react-native. After probably 20 hours of fighting this bug, re-implementing my project, trying different devices, I believe the root cause is tied to my billing account for this project in the UMBC Google API console. At some point since the Fall of 2019, the permissions allowed to students were greatly reduced & I believe I must migrate my project to a personal email. I remember when we were getting started in 628, we all tried to create our own firebase project to no avail. I had my pre-existing project from my original implementation in CMSC 447, but the credit card linked to the account has since expired & I no longer have permission to assign billing accounts to my project. 
+
+This has been an incredibly frustrating few days and I'm attempting to reconfigure my cloud shell first thing tomorrow so that these issues don't happen again. 
+
 
