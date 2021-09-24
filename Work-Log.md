@@ -38,4 +38,10 @@ The last week I've been driving myself up a wall using around this [firebase/una
 
 This has been an incredibly frustrating few days and I'm attempting to reconfigure my cloud shell first thing tomorrow so that these issues don't happen again. 
 
+09/24 (later in the day)
+
+Firebase/unavailable solved by de-versioning from google-services 4.3.10 to 4.3.3. GET Queries now persist to the same firestore database as previous applications.
+
+commit link: https://github.com/jass2/RN_PawChat/commit/f2eeb2539b5e61bad410fe4b78df5ebc4e1fb0ec
+
 
