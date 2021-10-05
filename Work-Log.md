@@ -45,3 +45,10 @@ Firebase/unavailable solved by de-versioning from google-services 4.3.10 to 4.3.
 commit link: https://github.com/jass2/RN_PawChat/commit/f2eeb2539b5e61bad410fe4b78df5ebc4e1fb0ec
 
 
+10/03 & 10/04
+
+Created the main user flow with newly successful queries. Display paged posts in a card displaying date and poster. Created form for form post. Just came short of having post succeed, getting a weird render bug for the button's color when click is tied to button
+
+commit link: https://github.com/jass2/RN_PawChat/commit/2aae1134406237bb6b3fc46ccda60aa637d8ed18 
+https://github.com/jass2/RN_PawChat/commit/788ffc02be769c0a22023a6dab526ec042cad5a0
+
