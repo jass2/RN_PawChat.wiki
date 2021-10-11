@@ -58,4 +58,4 @@ https://github.com/jass2/RN_PawChat/commit/788ffc02be769c0a22023a6dab526ec042cad
 Updated final login flow with appropriate sign in and sign out. Removed placeholder items, changed data models to use Firebase Timestamp objects. Fixed the glaring render bug on a post. Posts can now be made and read. Added App bar for future navigation. Reached out to DoIT Data contract for access to course offering data keeping in mind future features. 
 
 
-
+commit link: https://github.com/jass2/RN_PawChat/commit/3fe4e45e1a1a0eb7c55d22c75a63bcec8686fcf5
