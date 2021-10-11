@@ -52,3 +52,10 @@ Created the main user flow with newly successful queries. Display paged posts in
 commit link: https://github.com/jass2/RN_PawChat/commit/2aae1134406237bb6b3fc46ccda60aa637d8ed18 
 https://github.com/jass2/RN_PawChat/commit/788ffc02be769c0a22023a6dab526ec042cad5a0
 
+
+10/10 & 10/11
+
+Updated final login flow with appropriate sign in and sign out. Removed placeholder items, changed data models to use Firebase Timestamp objects. Fixed the glaring render bug on a post. Posts can now be made and read. Added App bar for future navigation. Reached out to DoIT Data contract for access to course offering data keeping in mind future features. 
+
+
+
