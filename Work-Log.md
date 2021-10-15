@@ -66,3 +66,10 @@ commit link: https://github.com/jass2/RN_PawChat/commit/3fe4e45e1a1a0eb7c55d22c7
 Completed responsible querying for updating the main list of posts. Page queries are of size 15, scrolling down loads the next 15. scrolling up to the top refreshes the current. Making a new post updates the homepage onBack() navigation from post event
 
 commit link: https://github.com/jass2/RN_PawChat/commit/517342b2a6ad06870845fb389a2df46d8fe31cde
+
+
+10/14
+
+Implemented methods to serialize objects. Added "view post" view to expand comments under a post. Enabled commenting under a post
+
+commit link: 
