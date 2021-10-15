@@ -73,3 +73,4 @@ commit link: https://github.com/jass2/RN_PawChat/commit/517342b2a6ad06870845fb38
 Implemented methods to serialize objects. Added "view post" view to expand comments under a post. Enabled commenting under a post
 
 commit link: 
+https://github.com/jass2/RN_PawChat/commit/047a4c429adac15c894cdb44d488710ee2984086
